@@ -8,7 +8,7 @@ A simple Tic Tac Toe game built using HTML, CSS, and JavaScript (ES6).
 ![Play Game UI](./screenshots/play-preview.png)
 
 ## 🔗 Live Demo
-[🎮 Play Live Game](kg-se.github.io/tic-tac-toe-game/)
+[🎮 Play Live Game](https://kg-se.github.io/tic-tac-toe-game/)
 
 ## 🚀 Features
 - Start/close game functionality
